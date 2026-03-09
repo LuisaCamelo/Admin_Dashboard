@@ -1,0 +1,88 @@
+.login-container {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-image: url("../assets/login-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.login-card {
+  width: 350px;
+  padding: 40px;
+  border-radius: 15px;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+
+  text-align: center;
+  color: white;
+}
+
+.login-card h2 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 26px;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.login-icon {
+  width: 100px;
+  height: 100px;
+  background-color: #EFEBF0;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 15px auto;
+  color: white;
+  font-size: 40px;
+  
+}
+
+.login-icon img {
+  width: 100px;
+  height: 100px;
+}
+
+.login-input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  color: white;
+  border-radius: 6px;
+  border: 1px solid #C5C9E6;
+  background-color: rgba(178, 168, 213, 0.4);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  
+}
+
+.login-input::placeholder {
+  color: white;
+  opacity: 1; 
+}
+
+.login-button {
+  width: 100%;
+  padding: 10px;
+  background-color:#3f2f8f;
+  color: white;
+  border: 2px solid #5341a2;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.login-button:hover {
+  background-color: #5341a2;
+}

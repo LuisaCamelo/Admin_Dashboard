@@ -1,0 +1,95 @@
+.users-container {
+  display: flex;
+  height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  }
+
+.main-content {
+  flex: 1;
+  background: #f4f6fb;
+  padding: 30px;
+}
+
+.topbar {
+  margin-bottom: 30px;
+}
+
+.user-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.user-form input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.user-form button {
+  padding: 8px 15px;
+  background-color: #4f3fa3;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  display: inline-flex;  
+  align-items: center;   
+  justify-content: center;
+  gap: 6px;  
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.users-table thead {
+  background-color: #8C8CD4;
+  color: black;
+}
+
+.users-table tbody tr:nth-child(even) {
+  background-color: #E5E3FC;
+}
+
+.users-table th,
+.users-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+.edit-btn {
+  margin-right: 10px;
+  background: #ffc107;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: inline-flex;  
+  align-items: center;   
+  justify-content: center;
+  gap: 6px;  
+}
+
+.delete-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: inline-flex;  
+  align-items: center;   
+  justify-content: center;
+  gap: 6px;  
+}
+.icon {
+  font-size: 2px;
+  display: flex;
+}
+
+
+
